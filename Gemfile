@@ -40,6 +40,18 @@ gem "thruster", require: false
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # gem "image_processing", "~> 1.2"
 
+# Active admin
+gem 'activeadmin'
+
+# Devise
+gem 'devise'
+
+# Sprockets is a Ruby library for compiling and serving web assets
+gem "sprockets-rails"
+
+# This gem integrates the C implementation of Sass, LibSass, into the asset pipeline.
+gem 'sassc-rails'
+
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
