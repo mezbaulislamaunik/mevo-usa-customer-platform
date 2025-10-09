@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  email: MyString
+  username: MyString
+  password: MyString
+  client_id: 
+  role_id: 
+  is_active: false
+  is_mevo_user: false
+
+two:
+  name: MyString
+  email: MyString
+  username: MyString
+  password: MyString
+  client_id: 
+  role_id: 
+  is_active: false
+  is_mevo_user: false

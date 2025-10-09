@@ -1,0 +1,71 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  vin: MyString
+  year: 1
+  make_date: 2025-10-09
+  model: MyString
+  trim_level: 1
+  purchase_price: 
+  purchase_date: 2025-10-09
+  purchase_channel: MyString
+  purchase_mileage: 
+  current_mileage: 
+  average_monthly_mileage: 
+  condition_rating: 1
+  expected_rpu: 1.5
+  company_gross_margin: 1
+  principle_balance: 
+  monthly_payment: 
+  maturity_date: 2025-10-09
+  sale_date: 2025-10-09
+  sale_price: 
+  sale_channel: MyString
+  planned_turn_back_date: 2025-10-09
+  financing_amort_rate: 
+  fleet_acquisition_cost: 
+  disposal_cost: 
+  booked_depr_rate: 1
+  gain_loss_on_sales: 
+  repair_cost: 
+  maintenance_cost: 
+  interest_expense: 
+  total_fleet_cost: 
+  created_date: 2025-10-09
+  user_id: 
+  updated_date: 2025-10-09
+
+two:
+  vin: MyString
+  year: 1
+  make_date: 2025-10-09
+  model: MyString
+  trim_level: 1
+  purchase_price: 
+  purchase_date: 2025-10-09
+  purchase_channel: MyString
+  purchase_mileage: 
+  current_mileage: 
+  average_monthly_mileage: 
+  condition_rating: 1
+  expected_rpu: 1.5
+  company_gross_margin: 1
+  principle_balance: 
+  monthly_payment: 
+  maturity_date: 2025-10-09
+  sale_date: 2025-10-09
+  sale_price: 
+  sale_channel: MyString
+  planned_turn_back_date: 2025-10-09
+  financing_amort_rate: 
+  fleet_acquisition_cost: 
+  disposal_cost: 
+  booked_depr_rate: 1
+  gain_loss_on_sales: 
+  repair_cost: 
+  maintenance_cost: 
+  interest_expense: 
+  total_fleet_cost: 
+  created_date: 2025-10-09
+  user_id: 
+  updated_date: 2025-10-09
