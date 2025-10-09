@@ -22,7 +22,11 @@ default: &default
 
 development:
   <<: *default
-  database: mevo_usa_platform_rails_development
+  database: mevoassetdb
+  username: bizmotion_user
+  password: bizmotion123
+  host: db.dev.bizmotionapp.com
+  port: 5552
 
   # The specified database role being used to connect to PostgreSQL.
   # To create additional roles in PostgreSQL see `$ createuser --help`.

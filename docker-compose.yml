@@ -1,0 +1,33 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: bizmotion_user
+      POSTGRES_PASSWORD: bizmotion123
+      POSTGRES_DB: mevoassetdb
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+  web:
+    image: bizmotionadmin/mevoasset:dev
+#    build:
+#     context: .
+#     dockerfile: Dockerfile.dev
+#    command: bash -c "rm -f tmp/pids/server.pid && bundle exec rails server -b 0.0.0.0"
+    volumes:
+      - ".:/app"       # Mount local code for live reload
+      - bundle_cache:/usr/local/bundle
+    ports:
+      - "3000:3000"
+    depends_on:
+      - db
+    environment:
+      DATABASE_URL: postgres://bizmotion_user:bizmotion123@db:5432/mevoassetdb
+      RAILS_ENV: development
+      RAILS_MASTER_KEY: ${RAILS_MASTER_KEY}
+
+volumes:
+  db_data:
+  bundle_cache:

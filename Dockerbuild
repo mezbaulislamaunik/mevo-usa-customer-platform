@@ -1,0 +1,19 @@
+#!/bin/bash
+
+# Variables
+DOCKER_USERNAME="bizmotionadmin"
+DOCKER_PASSWORD="ssnr@motion"
+DOCKER_IMAGE_NAME="mevoasset"
+DOCKER_IMAGE_TAG="dev"
+
+# Build the Docker image
+docker build --no-cache --platform linux/amd64 -f Dockerfile.dev -t "${DOCKER_USERNAME}"/"${DOCKER_IMAGE_NAME}":"${DOCKER_IMAGE_TAG}" .
+
+# Log in to Docker Hub
+echo "$DOCKER_PASSWORD" | docker login -u "${DOCKER_USERNAME}" --password-stdin
+
+# Push the Docker image to Docker Hub
+docker push "${DOCKER_USERNAME}"/"${DOCKER_IMAGE_NAME}":"${DOCKER_IMAGE_TAG}"
+
+# Logout from Docker Hub
+docker logout
